@@ -1,0 +1,144 @@
+/* ======= GERAL ======= */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url("shopping.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+}
+
+/* ======= HEADER ======= */
+header {
+    background-color: #0077cc;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+header.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ======= CONTEÚDO ======= */
+main {
+    padding: 40px;
+}
+
+.content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.content img {
+    display: block;         /* faz a imagem se comportar como bloco */
+    margin: 20px auto;      /* centraliza horizontalmente */
+    border-radius: 10px;
+    max-width: 100%;        /* deixa responsiva */
+    height: auto;
+}
+
+
+/* ======= BOTÕES ======= */
+.btn {
+    display: inline-block;
+    background: #0077cc;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: 20px;       /* adiciona espaçamento acima do botão */
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #005fa3;
+    transform: scale(1.05);
+}
+
+
+/* ======= SERVIÇOS (CARDS) ======= */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 250px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ======= FORMULÁRIO ======= */
+.contato-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+.contato-form input,
+.contato-form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+.contato-form input:focus,
+.contato-form textarea:focus {
+    border-color: #0077cc;
+    outline: none;
+}
+
+/* ======= FOOTER ======= */
+footer {
+    background-color: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+    font-size: 0.9em;
+}
